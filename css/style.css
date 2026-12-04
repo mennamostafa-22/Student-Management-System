@@ -1,0 +1,48 @@
+
+body {
+    background-color: #f5f0fa;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #68428c;
+    font-weight: bold;
+}
+
+.card {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 15px;
+}
+
+.form-control {
+    padding: 10px;
+    border: 1px solid #d8c5e8;
+}
+
+.form-control:focus {
+    border-color: #9b72bd;
+    box-shadow: 0 0 5px #d8c5e8;
+}
+
+.btn-primary {
+    background-color: #8055a5;
+    border-color: #8055a5;
+}
+
+.btn-primary:hover {
+    background-color: #68428c;
+}
+
+.btn-success {
+    background-color: #679b83;
+    border-color: #679b83;
+}
+
+#studentsDisplay li {
+    padding: 12px;
+}
+
+#errorBox {
+    margin-top: 10px;
+}
